@@ -6,7 +6,7 @@ Image viewer. Fast, easy to use. Optional video support.
 
 ### 本分支新增功能 / New features in this fork
 
-This is a fork of [easymodo/qimgv](https://github.com/easymodo/qimgv) with three extra viewer features:
+This is a fork of [easymodo/qimgv](https://github.com/easymodo/qimgv) with four extra viewer features:
 
 #### 1. 中心十字标 / Center Crosshair  — `Alt+C`
 
@@ -38,6 +38,12 @@ This is a fork of [easymodo/qimgv](https://github.com/easymodo/qimgv) with three
 - **默认开启**：浏览图片时自动保持缩放级别和当前可视区域，切换图片后光标所指的像素不变（适合逐张对比同尺寸图片）
 - 在锁定状态下继续缩放/平移，切换图片时会保持**新的**缩放位置
 - `F9` 可随时开关，标题栏会显示 `[zoom lock]` 状态
+
+#### 5. Windows 版图像格式支持 / Image formats
+
+- Windows 安装包与便携版附带 `qtiff.dll`、`qtga.dll`、`qwbmp.dll` 插件，除常见格式外还支持 **TIFF（`.tif`/`.tiff`，含 LZW 压缩）**、TGA、WBMP
+- TIFF 单通道图像同样支持中心十字标和 `Gray: N` 像素信息显示
+- 安装时自动关联常用图片格式（含 `.tif`/`.tiff`）
 
 #### 设置 / Settings
 
